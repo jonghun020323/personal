@@ -1,0 +1,111 @@
+body {
+    font-family: 'Suit', sans-serif; 
+    text-align: center;
+    background-color: #ffffff; 
+    transition: background-color 1s ease; 
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.6); 
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+    max-width: 500px;
+    width: 100%;
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+h1 { 
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.subtitle { 
+    margin-bottom: 30px; 
+    opacity: 0.7; 
+    font-size: 0.95rem; 
+}
+
+.file-input { 
+    display: none; 
+}
+
+.file-label {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #333;
+    color: white;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.file-label:hover { 
+    transform: translateY(-2px); 
+    background-color: #000;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#uploadedImage {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    border-radius: 50%; 
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin-top: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    border: 5px solid white;
+}
+
+#result-area {
+    margin-top: 20px;
+}
+
+#result-title {
+    font-size: 1.5rem;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+#result-desc {
+    color: #555;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+#palette-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.color-chip {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    border: 2px solid white;
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.color-chip:hover {
+    transform: scale(1.2);
+}
+
+#label-container {
+    font-size: 0.8rem;
+    opacity: 0.5;
+    margin-top: 30px;
+}
+ 

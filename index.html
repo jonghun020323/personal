@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 퍼스널 컬러 진단</title>
+    <link rel="stylesheet" href="mystyle.css"> 
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎨 AI 퍼스널 컬러 진단</h1>
+        <p class="subtitle">얼굴 사진을 올리면 웜톤/쿨톤을 분석해 드려요</p>
+
+        <div class="upload-box">
+            <input type="file" id="imageInput" accept="image/*" class="file-input">
+            <label for="imageInput" class="file-label">📸 내 사진 업로드</label>
+        </div>
+
+        <div id="preview">
+            <img src="intro.png" id="uploadedImage" alt="사진을 선택해주세요">
+        </div>
+        
+        <div id="result-area">
+            <h2 id="result-title">진단 결과 대기 중...</h2>
+            <p id="result-desc">사진을 올리면 어울리는 컬러를 추천해 드립니다.</p>
+        </div>
+
+        <div id="palette-container">
+            </div>
+
+        <div id="label-container"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+    <script type="text/javascript" src="myjs.js"></script>
+      
+</body>
+</html>
